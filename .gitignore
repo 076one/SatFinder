@@ -1,0 +1,4 @@
+*.jks
+.kspass
+*.apk
+tmp/
